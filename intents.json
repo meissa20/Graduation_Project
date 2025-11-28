@@ -1,0 +1,86 @@
+{
+    "intents": [
+        {
+            "tag": "greeting",
+            "patterns": [
+                "Hi",
+                "Hey",
+                "Hello",
+                "What's up",
+                "Hey, how are you?",
+                "Good morning",
+                "Yo"
+            ],
+            "responses": [
+                "Hello! How can I help you?",
+                "Hi there! What’s going on?"
+            ]
+        },
+
+        {
+            "tag": "help_request",
+            "patterns": [
+                "I need help",
+                "Can you help me?",
+                "Please help",
+                "Help me please",
+                "Assist me",
+                "I need assistance",
+                "I need support"
+            ],
+            "responses": [
+                "I'm here. What do you need?",
+                "Sure, how can I assist you?"
+            ]
+        },
+
+        {
+            "tag": "danger",
+            "patterns": [
+                "I'm in danger",
+                "Someone is following me",
+                "I think I'm being watched",
+                "I'm not safe",
+                "This is dangerous",
+                "I feel threatened"
+            ],
+            "responses": [
+                "Stay calm. I will take action immediately.",
+                "I understand. Activating safety mode."
+            ]
+        },
+
+        {
+            "tag": "emergency",
+            "patterns": [
+                "Call the police",
+                "I need help now",
+                "This is an emergency",
+                "Please send help",
+                "I'm being attacked",
+                "Help me now",
+                "I need immediate assistance",
+                "Call emergency services"
+            ],
+            "responses": [
+                "Emergency detected. Taking action.",
+                "Alert triggered. Stay where you are."
+            ]
+        },
+
+        {
+            "tag": "goodbye",
+            "patterns": [
+                "Bye",
+                "See you",
+                "Goodbye",
+                "Talk later",
+                "See you soon"
+            ],
+            "responses": [
+                "Goodbye and stay safe!",
+                "Take care!"
+            ]
+        }
+    ]
+}
